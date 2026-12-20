@@ -1,9 +1,9 @@
-# Future Mongolia Framework – Foundational Principles
+# Foundational Principles
 
 ## Overview
 
-The Future Mongolia Framework is built on a set of guiding principles rather than a fixed timeline.  
-Its purpose is to explore development pathways that protect Mongolia’s natural environment, strengthen economic resilience, and support long-term wellbeing for its people.
+The Future Mongolia Framework is built on a set of guiding principles rather than a fixed timeline.
+Its purpose is to explore development pathways that protect Mongolia's natural environment, strengthen economic resilience, and support long-term wellbeing for its people.
 
 The framework supports circular economy concepts while maintaining national independence in policy design.
 
@@ -28,10 +28,13 @@ Digital infrastructure and technological innovation should strengthen national c
 Economic growth should improve the wellbeing of citizens, support education, health, and equal opportunity.
 
 ### 7. Cultural Continuity
-Development should respect Mongolia’s cultural heritage, traditional knowledge, and nomadic ecological wisdom.
+Development should respect Mongolia's cultural heritage, traditional knowledge, and nomadic ecological wisdom.
 
 ## Long-Term Perspective
 
-The Future Mongolia Framework is not tied to a specific year or geopolitical timeline.  
+The Future Mongolia Framework is not tied to a specific year or geopolitical timeline.
 Instead, it is designed as a long-term development philosophy based on sustainability, responsibility, and national independence.
 
+---
+
+Back to the [Future Mongolia Framework](../../README.md).

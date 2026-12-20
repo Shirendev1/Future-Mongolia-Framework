@@ -19,9 +19,9 @@ Trams, metro and electric buses make it easy to live without a car, which reduce
 ## Relevance for Mongolia
 
 These ideas connect to other parts of the framework:
-- [Mongolian Built Environment System](Mongolian%20Built%20Environment%20System.md) — green neighborhoods and ger district renewal
-- [Circular Economy Policy](circular-economy-policy.md) — waste sorting and recycling
+- [Mongolian Built Environment System](built-environment-system.md) — green neighborhoods and ger district renewal
+- [Circular Economy Policy](../policies/circular-economy-policy.md) — waste sorting and recycling
 
 ---
 
-Back to the [Future Mongolia Framework](README.md).
+Back to the [Future Mongolia Framework](../../README.md).

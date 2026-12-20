@@ -20,3 +20,7 @@ This concept aligns with discussions around:
 
 ## Status
 Concept proposal – open for discussion and collaboration.
+
+---
+
+Back to the [Future Mongolia Framework](../../README.md).

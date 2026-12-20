@@ -1,6 +1,6 @@
-# SYSTEM ARCHITECTURE
+# System Architecture
 
-This document describes the five key layers of the system architecture:
+This document describes the five layers of the Future Mongolia Framework, the responsibilities of each layer and how they interact.
 
 ## 1. Governance Layer
 The Governance Layer is responsible for establishing the frameworks, regulations, and policies that guide decision-making and resource allocation within the system. It ensures accountability, transparency, and stakeholder engagement in the management of resources and projects.
@@ -20,7 +20,7 @@ This layer includes the technological tools, platforms, and systems that facilit
 The Sustainable Industry layer focuses on creating economic activities that minimize environmental impact and promote social equity. This involves industry practices that are resource-efficient, reduce waste, and promote sustainable development.
 
 ### Interactions:
-- Partner with the Digital & Knowledge Infrastructure for data-driven insights.
+- Partners with the Digital & Knowledge Infrastructure for data-driven insights.
 - Coordinates with the Circular Economy to optimize resource use and recycling.
 
 ## 4. Circular Economy
@@ -37,10 +37,10 @@ The International Collaboration layer encourages partnerships and cooperation ac
 - Engages with all layers to foster synergies and joint initiatives.
 - Partners with the Governance Layer to ensure that international policies align with local regulations and practices.
 
-Related Project:
+## Related project
 
-Future Thinking: Digital Infrastructure for Mongolia
+[Future Thinking: Digital Infrastructure for Mongolia](https://github.com/Shirendev1/future-thinking-digital-infrastructure)
 
-https://github.com/Shirendev1/future-thinking-digital-infrastructure
+---
 
-This framework outlines the interactions and responsibilities of each layer, ensuring a comprehensive approach to sustainable development.
+Back to the [Future Mongolia Framework](../../README.md).

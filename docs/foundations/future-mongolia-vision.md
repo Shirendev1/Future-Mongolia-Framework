@@ -17,7 +17,7 @@ The goal is to move beyond a resource-dependent economy and create a diversified
 ## Strategic Pillars
 
 ### 1. Resource Governance
-Responsible management of Mongolia’s natural resources through transparent policies and long-term sustainability.
+Responsible management of Mongolia's natural resources through transparent policies and long-term sustainability.
 
 ### 2. Circular Economy
 Reducing waste, promoting recycling industries, and encouraging sustainable production systems.
@@ -35,4 +35,6 @@ Investing in education, research, and innovation to create a future-ready workfo
 
 Future Mongolia aims to become a model of sustainable development where economic prosperity, environmental balance, and social wellbeing grow together.
 
+---
 
+Back to the [Future Mongolia Framework](../../README.md).

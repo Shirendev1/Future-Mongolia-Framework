@@ -10,7 +10,7 @@ Mongolia's economy depends heavily on mining and raw resource exports. This fram
 
 ## Structure
 
-The framework is organized in five connected layers (see [System Architecture](SYSTEM_ARCHITECTURE.md)):
+The framework is organized in five connected layers (see [System Architecture](docs/foundations/system-architecture.md)):
 
 1. **Governance** — policies, transparency and accountability for resources
 2. **Digital & Knowledge Infrastructure** — data, platforms and monitoring tools
@@ -21,25 +21,34 @@ The framework is organized in five connected layers (see [System Architecture](S
 ## Documents
 
 **Foundations**
-- [Foundational Principles](foundational-principles.md) — the values behind the framework
-- [Future Mongolia Vision](future-mongolia-vision.md) — strategic pillars
-- [System Architecture](SYSTEM_ARCHITECTURE.md) — five layers and how they connect
+- [Foundational Principles](docs/foundations/foundational-principles.md) — the values behind the framework
+- [Future Mongolia Vision](docs/foundations/future-mongolia-vision.md) — strategic pillars
+- [System Architecture](docs/foundations/system-architecture.md) — five layers and how they connect
 
 **Policy areas**
-- [Mining Governance Policy](mining-governance-policy.md)
-- [Circular Economy Policy](circular-economy-policy.md)
-- [Resource Transition Strategy](resource-transition.md)
+- [Mining Governance Policy](docs/policies/mining-governance-policy.md)
+- [Circular Economy Policy](docs/policies/circular-economy-policy.md)
+- [Resource Transition Strategy](docs/policies/resource-transition-strategy.md)
 
 **System concepts**
-- [Industrial & Engineering System](Industrial%20%26%20Engineering%20System.md) — heavy equipment repair and remanufacturing
-- [Mongolian Built Environment System](Mongolian%20Built%20Environment%20System.md) — climate-adaptive housing and ger district renewal
-- [Green Urban Infrastructure](green-urban-infrastructure-system.md) — lessons from European cities
-- [Mongolian Digital Ecosystem](mongolian-digital-ecosystem.md) — .mn domain and Mongolian language online
-- [AI Resource Monitoring](AI-Resource-Monitoring.md) — transparent tracking of mineral resources
+- [Industrial & Engineering System](docs/systems/industrial-engineering-system.md) — heavy equipment repair and remanufacturing
+- [Mongolian Built Environment System](docs/systems/built-environment-system.md) — climate-adaptive housing and ger district renewal
+- [Green Urban Infrastructure](docs/systems/green-urban-infrastructure.md) — lessons from European cities
+- [Mongolian Digital Ecosystem](docs/systems/mongolian-digital-ecosystem.md) — .mn domain and Mongolian language online
+- [AI Resource Monitoring](docs/systems/ai-resource-monitoring.md) — transparent tracking of mineral resources
 
 **Planning**
-- [Pilot Projects](PILOT_PROJECTS.md)
-- [Roadmap](ROADMAP.md)
+- [Pilot Projects](docs/planning/pilot-projects.md)
+- [Roadmap](docs/planning/roadmap.md)
+
+## Open discussions
+
+Ideas still being worked out are in the [issues](https://github.com/Shirendev1/Future-Mongolia-Framework/issues). Comments are welcome:
+
+- [Governance System Design](https://github.com/Shirendev1/Future-Mongolia-Framework/issues/2)
+- [Inclusive Economic Transformation](https://github.com/Shirendev1/Future-Mongolia-Framework/issues/3)
+- [Environment and Climate Strategy](https://github.com/Shirendev1/Future-Mongolia-Framework/issues/6)
+- [Mongolian Regional Circular Economy Model](https://github.com/Shirendev1/Future-Mongolia-Framework/issues/7)
 
 ## Related projects
 

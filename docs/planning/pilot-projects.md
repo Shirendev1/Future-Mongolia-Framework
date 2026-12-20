@@ -1,7 +1,9 @@
 # Pilot Projects
 
-This section outlines initial pilot initiatives designed to test and demonstrate key ideas of the Future Mongolia Framework.  
+This section outlines initial pilot initiatives designed to test and demonstrate key ideas of the Future Mongolia Framework.
 These projects aim to validate practical solutions that support sustainable development, technological progress, and economic diversification.
+
+> **Status:** Ideas only. The partners listed are types of possible partners, not confirmed ones. Only a first open-data step for project 4 is being built, in [mongolia-resource-mirror](https://github.com/Shirendev1/mongolia-resource-mirror).
 
 ---
 
@@ -57,7 +59,7 @@ To develop a digital governance platform that increases transparency, improves p
 ## 3. Circular Economy Mining System
 
 ### Objective
-To introduce circular economy practices into Mongolia’s mining sector, focusing on resource efficiency and waste reduction.
+To introduce circular economy practices into Mongolia's mining sector, focusing on resource efficiency and waste reduction.
 
 ### Key Focus Areas
 - Reuse of mining waste materials
@@ -77,20 +79,28 @@ To introduce circular economy practices into Mongolia’s mining sector, focusin
 - Creation of recycling and secondary material industries
 - Transition toward a more sustainable mining model
 
-### AI Resource Monitoring System
+---
 
-Goal:
-Use artificial intelligence and satellite data to identify mineral deposits and monitor mining activities in real time.
+## 4. AI Resource Monitoring System
 
-Key functions:
+### Objective
+To use artificial intelligence and satellite data to identify mineral deposits and monitor mining activities in real time.
+
+### Key Functions
 - Mineral resource identification using AI
 - Real-time monitoring of extraction
 - Export tracking and transparency
 - Environmental monitoring
+
+More detail: [AI Resource Monitoring](../systems/ai-resource-monitoring.md)
+
 ---
 
 ## Future Development
 
-These pilot projects are intended as initial demonstrations.  
-Successful pilots may scale into national programs that contribute to Mongolia’s long-term sustainable development.
+These pilot projects are intended as initial demonstrations.
+Successful pilots may scale into national programs that contribute to Mongolia's long-term sustainable development.
 
+---
+
+Back to the [Future Mongolia Framework](../../README.md).

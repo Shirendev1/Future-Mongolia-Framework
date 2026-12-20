@@ -1,6 +1,6 @@
 # Roadmap for Future Mongolia Framework
 
-The framework is guided by principles rather than fixed dates (see [Foundational Principles](foundational-principles.md)). This roadmap shows stages, and where the work stands today.
+The framework is guided by principles rather than fixed dates (see [Foundational Principles](../foundations/foundational-principles.md)). This roadmap shows stages, and where the work stands today.
 
 ## Now — Ideas and first pilots
 
@@ -11,7 +11,7 @@ The framework is guided by principles rather than fixed dates (see [Foundational
 
 ## Next — Testing and partners
 
-- Test selected pilot ideas from [Pilot Projects](PILOT_PROJECTS.md) on a small scale
+- Test selected pilot ideas from [Pilot Projects](pilot-projects.md) on a small scale
 - Build a group of partners: researchers, civil society, industry and public institutions
 - Add data, sources and real examples to the policy documents
 
@@ -23,4 +23,4 @@ The framework is guided by principles rather than fixed dates (see [Foundational
 
 ---
 
-Back to the [Future Mongolia Framework](README.md).
+Back to the [Future Mongolia Framework](../../README.md).

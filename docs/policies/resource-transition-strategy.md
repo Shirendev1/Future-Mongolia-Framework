@@ -2,7 +2,7 @@
 
 ## Overview
 
-Mongolia’s economy has long depended on the extraction and export of natural resources, particularly mining. While this sector has generated significant revenue, it has also created economic vulnerability, environmental pressure, and limited diversification.
+Mongolia's economy has long depended on the extraction and export of natural resources, particularly mining. While this sector has generated significant revenue, it has also created economic vulnerability, environmental pressure, and limited diversification.
 
 This strategy outlines a transition toward a more balanced and sustainable economic structure.
 
@@ -35,4 +35,6 @@ Strengthen education and skills training to support a knowledge-based economy.
 
 The long-term goal is to transform Mongolia into a diversified economy where mining is only one component of a broader, sustainable development system.
 
+---
 
+Back to the [Future Mongolia Framework](../../README.md).
