@@ -13,4 +13,6 @@ Use artificial intelligence and digital monitoring to make Mongolia's natural re
 Concept. A first open-data step is being built in a separate repository:
 [mongolia-resource-mirror](https://github.com/Shirendev1/mongolia-resource-mirror)
 
-Back to the [Future Mongolia Framework](README.md).
+---
+
+Back to the [Future Mongolia Framework](../../README.md).

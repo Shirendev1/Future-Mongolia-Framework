@@ -38,4 +38,6 @@ Encourage research and innovation in sustainable materials and technologies.
 - New green industries
 - Sustainable resource use
 
+---
 
+Back to the [Future Mongolia Framework](../../README.md).

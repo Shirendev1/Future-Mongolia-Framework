@@ -67,4 +67,4 @@ The system could seek cooperation with international engineering and equipment c
 
 ---
 
-Back to the [Future Mongolia Framework](README.md).
+Back to the [Future Mongolia Framework](../../README.md).
